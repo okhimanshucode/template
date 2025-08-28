@@ -1,0 +1,31 @@
+# === Backend ignores ===
+backend/venv/
+backend/.env
+backend/static/
+backend/app/static/
+
+
+# === Frontend ignores ===
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+frontend/build/
+frontend/.next/
+
+# === Python cache ===
+**/__pycache__/
+
+# Optional: OS/IDE specific ignores
+.DS_Store
+*.log
+*.pyc
+.env
+
+
+venv/
+__pycache__/
+
+.venv/
+.vscode/
+static/
+
